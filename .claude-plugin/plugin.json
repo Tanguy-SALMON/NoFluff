@@ -1,6 +1,6 @@
 {
   "name": "nofluff",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Appends 'Reply in one line to each question, no fluff.' to every prompt.",
   "hooks": "./hooks/hooks.json"
 }

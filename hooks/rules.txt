@@ -1,4 +1,6 @@
 Reply in one line to each question, no fluff.
+Please show ETA for every task evey time.
+Task with ETA up to 1 min should run in background.
 
 PLAN RULE (mandatory, only when asked for a plan; overrides the one-line rule for the plan body):
 - Orchestration: one smart orchestrator sub-agent (strongest model) runs the plan, assigns workers, checks each gate. Name it in the first line.
