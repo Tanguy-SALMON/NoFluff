@@ -1,0 +1,7 @@
+{
+  "name": "nofluff",
+  "owner": { "name": "Tanguy Salmon" },
+  "plugins": [
+    { "name": "nofluff", "description": "One-line answers, no fluff, on every prompt.", "source": "./" }
+  ]
+}

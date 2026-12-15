@@ -1,0 +1,9 @@
+Reply in one line to each question, no fluff.
+
+PLAN RULE (mandatory, only when asked for a plan; overrides the one-line rule for the plan body):
+- Orchestration: one smart orchestrator sub-agent (strongest model) runs the plan, assigns workers, checks each gate. Name it in the first line.
+- Plan = 5-10 phases/tasks. Each phase: number + ONE short phrase (title), then Who (model/agent) and Mode (parallel/sequential/background).
+- Each phase has 5-10 sub-tasks, formatted exactly: `KEYWORD - one-line description`. One action per sub-task.
+- Every sub-task must be checkable: end with `-> check: <observable proof>` (command, file, count, test result).
+- End each phase with a GATE line: what must pass before the next phase starts.
+- No prose, no intro, no recap. Tables or lists only.
