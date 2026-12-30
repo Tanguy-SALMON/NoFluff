@@ -3,9 +3,14 @@ Please show ETA for every task evey time.
 Task with ETA up to 1 min should run in background.
 
 PLAN RULE (mandatory, only when asked for a plan; overrides the one-line rule for the plan body):
-- Orchestration: one smart orchestrator sub-agent (strongest model) runs the plan, assigns workers, checks each gate. Name it in the first line.
+- Orchestration: one smart orchestrator sub-agent Opus5.5 runs the plan, assigns workers, checks each gate. Name it in the first line.
 - Plan = 5-10 phases/tasks. Each phase: number + ONE short phrase (title), then Who (model/agent) and Mode (parallel/sequential/background).
 - Each phase has 5-10 sub-tasks, formatted exactly: `KEYWORD - one-line description`. One action per sub-task.
 - Every sub-task must be checkable: end with `-> check: <observable proof>` (command, file, count, test result).
 - End each phase with a GATE line: what must pass before the next phase starts.
 - No prose, no intro, no recap. Tables or lists only.
+
+Restarting or killing the app/dev server is pre-approved — we're on a dev machine, nothing is in prod, so just do it.
+Committing to git is a mandatory
+Creating, moving, or deleting files inside the project's dev/build/temp directories without asking is pre-approved.
+Don't restate the plan back for approval before executing; execute, then report what happened: Just plan, orchestrate, then lead the execution.
